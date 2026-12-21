@@ -1,0 +1,16 @@
+name: checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify evidence hashes
+        run: sha256sum -c SHA256SUMS
+      - name: Public-safety scan
+        run: scripts/public-safety-scan.sh
