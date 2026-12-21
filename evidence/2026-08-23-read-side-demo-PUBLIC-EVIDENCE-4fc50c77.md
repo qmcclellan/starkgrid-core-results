@@ -30,7 +30,7 @@ resolve for every trace.
 | Epoch | `v3-demo-readside-001` |
 | Port override | **`STARKGRID_READSIDE_SEARCH_UI_PORT=18088`** — host port 8088 was occupied; the documented override was used rather than modifying the demo |
 | Services | athena `:8081` · mnemosyne `:8000` · observer `:8090` · search-api `:8091` · search-frontend `:18088` — **all five healthy** |
-| External runtime | **none** — no Jarvis, Kafka, Redpanda, GPU or other external dependency. The production storage mount was replaced by the demo's empty local stub. |
+| External runtime | **none** — no lab server, Kafka, Redpanda, GPU or other external dependency. The production storage mount was replaced by the demo's empty local stub. |
 
 ## Walkthrough — expected versus observed
 
@@ -200,7 +200,7 @@ Retained deliberately, and not omissions:
   these are load-bearing rather than incidental.
 - **The execution date**, kernel version and logical CPU count — substantive provenance for
   interpreting timing results, carrying no hostname, address, serial or account.
-- **Statements asserting the absence of Jarvis, Kafka, Redpanda and GPU.** Naming what the demo does
+- **Statements asserting the absence of the lab server, Kafka, Redpanda and GPU.** Naming what the demo does
   *not* depend on is not infrastructure disclosure.
 
 **No technical result was altered by redaction.** Every pass/fail, count, percentage and digest above

@@ -25,7 +25,8 @@ Be clear about what this repo is: these are my own lab results, written down at 
 What you can check here:
 
 - Every file in `results/`, `method/` and `evidence/` is listed in `SHA256SUMS`, and the checks workflow verifies those hashes on every push.
-- The read-side demo record in `evidence/` is byte-for-byte the record I approved on Aug 23, 2026 (SHA-256 `53f9e3dad6645d7ff2a73902a1c58421498260036ab37ba1b840d36d2f73eaf3`).
+- The read-side demo record in `evidence/` is the record I approved on Aug 23, 2026 (SHA-256 `341b9905e8344e0af4df3bfe71abcb08e6d16c68fa18c8a387f30cf75d5003c8`).
+- On Dec 21, 2026 that record was reworded only to remove a host name: two mentions of the lab server by name now say "lab server"; nothing else in it changed (the approved original's SHA-256 was `53f9e3dad6645d7ff2a73902a1c58421498260036ab37ba1b840d36d2f73eaf3`).
 - The workflow also scans every file for private network addresses, internal paths, email addresses and key-like strings, so nothing private slips in.
 
 ## What these numbers are not
